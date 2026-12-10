@@ -16,6 +16,22 @@
       rel="stylesheet"
       href="{{ url_for('static', filename='Portfolio.css') }}"
     />
+
+<style>
+    #snow-canvas {
+        position: fixed !important;
+        inset: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        max-width: 100vw !important;
+        max-height: 100vh !important;
+        pointer-events: none !important;
+        z-index: 999;
+        background: transparent;
+        display: block;
+    }
+</style>
+
     <link
       rel="icon"
       href="{{ url_for('static', filename='Logo/Logo.png') }}"
