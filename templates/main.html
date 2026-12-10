@@ -23,6 +23,7 @@
     />
   </head>
   <body>
+	<canvas id="snow-canvas" aria-hidden="true"></canvas>
     <nav
       class="navbar navbar-expand-lg {% if session.get('admin') %}navbar-admin{% endif %}"
     >
@@ -249,5 +250,6 @@
           setTimeout(() => toast.classList.add("d-none"), 2000);
         });
     </script>
+	<script src="./static/snow.js"></script>
   </body>
 </html>
