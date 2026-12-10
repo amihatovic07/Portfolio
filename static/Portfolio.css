@@ -807,7 +807,5 @@ html[data-theme="dark"] .contact-section {
     z-index: 999;
     pointer-events: none;
     background: transparent;
-    display: block;
 }
-
 
