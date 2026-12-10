@@ -801,10 +801,12 @@ html[data-theme="dark"] .contact-section {
 /* Snijeg preko cijelog ekrana */
 #snow-canvas {
     position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
     pointer-events: none;
+    background: transparent;
 }
 
