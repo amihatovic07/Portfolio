@@ -50,6 +50,12 @@ function animateSnow() {
     );
 
     snowflakes.forEach(flake => {
+        const darkMode =
+        document.documentElement.getAttribute('data-theme') === 'dark';
+
+        ctx.fillStyle = darkMode
+            ? `rgba(255,255,255,${flake.opacity})`
+            : `rgba(85,65,140,${flake.opacity})`;
         ctx.beginPath();
         ctx.arc(
             flake.x,
@@ -59,7 +65,7 @@ function animateSnow() {
             Math.PI * 2
         );
 
-        ctx.fillStyle = `rgba(255,255,255,${flake.opacity})`;
+        ctx.fillStyle = `rgba(255,0,0,${flake.opacity})`;
         ctx.fill();
 
         flake.phase += 0.01;
