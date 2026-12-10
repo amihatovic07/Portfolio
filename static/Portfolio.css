@@ -800,12 +800,13 @@ html[data-theme="dark"] .contact-section {
 
 /* Snijeg preko cijelog vidljivog dijela stranice */
 #snow-canvas {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 999;
-    pointer-events: none;
-    background: transparent;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 9999 !important;
+    pointer-events: none !important;
+    background: rgba(255, 0, 0, 0.25) !important;
 }
+
 
