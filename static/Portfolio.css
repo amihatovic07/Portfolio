@@ -797,3 +797,16 @@ html[data-theme="dark"] .contact-section {
 .skill-popover p {
     margin: 0;
 }
+
+/* Snijeg preko cijelog ekrana */
+#snow-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    pointer-events: none;
+    background: transparent;
+}
+
